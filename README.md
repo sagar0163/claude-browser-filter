@@ -50,3 +50,6 @@ It changes the system DNS and the active Wi-Fi or Ethernet connection.
 
 ## Remove
 Delete the `PreToolUse` entry that mentions `claude-browser-filter` from `~/.claude/settings.json`.
+
+## License
+MIT, see [LICENSE](LICENSE).
