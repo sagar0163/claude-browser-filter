@@ -9,6 +9,7 @@ It is **not a full ad blocker**: the hook only controls which sites Claude opens
 | `guard.py` | Claude Code hook that stops Claude opening sites in `blocklist.txt` |
 | `blocklist.txt` | One domain per line; subdomains are blocked too |
 | `hide-ads.js` | Ask Claude to run it in the pane to hide common ad slots |
+| `skip-youtube-ads.js` | Ask Claude to run it on a YouTube page to skip video ads; lasts until reload. YouTube's terms discourage ad blocking |
 | `dns-adguard.sh` | Optional: switch the whole computer to AdGuard DNS |
 | `test_guard.py` | Tests: `python3 test_guard.py` |
 
